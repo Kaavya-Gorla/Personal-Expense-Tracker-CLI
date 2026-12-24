@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "date": "2026-12-24",
+        "category": "Food",
+        "description": "Lunch",
+        "amount": 250
+    },
+    {
+        "id": 2,
+        "date": "2026-12-24",
+        "category": "Travel",
+        "description": "Bus fare",
+        "amount": 50
+    }
+]
