@@ -13,7 +13,7 @@ A simple, lightweight command-line Expense Tracker built in Python. It allows yo
 - **Persistent Storage:** Automatically saves and loads data from `expenses.json`.
 
 ## Project Structure
-
+'''text
 Personal-expense-Tracker-CLI/
 │
 ├── main.py              # Entry point with the interactive CLI menu
@@ -21,3 +21,4 @@ Personal-expense-Tracker-CLI/
 ├── report.py            # Summary and total calculation functions
 ├── storage.py           # JSON file loading and saving utilities
 └── expenses.json        # Auto-generated file storing expense records
+'''
